@@ -7,7 +7,7 @@ import {
 import { GetUnverifiedVendorsResponse } from "../types/vendor";
 
 const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL || "https://multi-vendor-backend-production.up.railway.app";
+  import.meta.env.VITE_API_BASE_URL || "https://ec-backend-production.up.railway.app/";
 
 class ApiService {
   private baseURL: string;
